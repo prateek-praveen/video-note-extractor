@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/VideoNoteExtractor.Api.props" />
+</Project>

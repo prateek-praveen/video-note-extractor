@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Y3a9ckdZw1CBDBsn+Dyilgi7OSJFsPvCgiq6CYoL3qg=",
+  "Source": "VideoNoteExtractor.Api",
+  "BasePath": "_content/VideoNoteExtractor.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

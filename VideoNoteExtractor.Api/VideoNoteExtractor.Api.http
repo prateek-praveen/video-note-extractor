@@ -1,0 +1,6 @@
+@VideoNoteExtractor.Api_HostAddress = http://localhost:5012
+
+GET {{VideoNoteExtractor.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
