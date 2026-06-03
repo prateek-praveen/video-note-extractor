@@ -1,0 +1,36 @@
+# Build results
+bin/
+obj/
+dist/
+build/
+
+# Dependencies
+node_modules/
+.npm
+
+# Environment variables and secrets
+*.env
+*.local
+appsettings.Development.json
+appsettings.*.json
+.secrets.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Package lock files (optional)
+package-lock.json
+
+# Compiled output
+*.dll
+*.exe
+*.pdb
